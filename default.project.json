@@ -1,0 +1,23 @@
+{
+  "name": "TruckLifeUSA",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "TruckLife": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "TruckLife": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "ReplicatedStorage": {
+      "TruckLife": {
+        "$path": "src/shared"
+      }
+    }
+  }
+}
