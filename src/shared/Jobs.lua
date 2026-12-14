@@ -1,0 +1,1 @@
+return {{id="delivery",name="Trucking Delivery",pay=800},{id="hauling",name="Trailer Hauling",pay=1200},{id="farm",name="Farm Work",pay=600},{id="transport",name="Vehicle Transport",pay=1500},{id="mechanic",name="Mechanic Job",pay=700},{id="tow",name="Tow Truck Job",pay=900},{id="racing",name="Racing",pay=1000},{id="show",name="Truck Show",pay=500}}
