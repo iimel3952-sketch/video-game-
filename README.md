@@ -32,7 +32,5 @@ Playable foundation code. Detailed 3D models/interiors and trailer physics are n
 ## License
 See LICENSE.md. Copyright Palmy Flask Studio.
 
-## Multiplayer
-
-Multiplayer systems: `src/server/Multiplayer.server.lua` (server) and `src/client/MultiplayerUI.client.lua` (client UI) — play together in convoys, truck meets and shared jobs.
-
+## Creator
+Roblox profile: https://www.roblox.com/share?code=8fc37677c8439f40be219ba1e71b284e&type=Profile&source=ProfileShare&stamp=1797272558198
