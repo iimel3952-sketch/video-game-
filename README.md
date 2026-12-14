@@ -34,3 +34,8 @@ See LICENSE.md. Copyright Palmy Flask Studio.
 
 ## Creator
 Roblox profile: https://www.roblox.com/share?code=8fc37677c8439f40be219ba1e71b284e&type=Profile&source=ProfileShare&stamp=1797272558198
+
+## Multiplayer
+
+Multiplayer systems: `src/server/Multiplayer.server.lua` (server) and `src/client/MultiplayerUI.client.lua` (client UI) — play together in convoys, truck meets and shared jobs.
+
