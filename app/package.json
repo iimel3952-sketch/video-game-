@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "babel-preset-expo": "~58.0.0",
+    "expo": "~58.1.2",
+    "expo-sqlite": "~58.0.18",
+    "expo-status-bar": "~58.0.6",
+    "react": "19.3.0",
+    "react-native": "0.88.2"
+  },
+  "devDependencies": {
+    "@expo/ngrok": "^4.1.3",
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "main": "index.ts",
+  "name": "truck-life-usa",
+  "private": true,
+  "scripts": {
+    "start": "expo start --port 8085"
+  },
+  "version": "1.1.0"
+}
